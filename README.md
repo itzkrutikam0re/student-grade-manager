@@ -33,7 +33,7 @@ student-grade-manager/
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/student-grade-manager.git
+   git clone https://github.com/itzkrutikam0re/student-grade-manager.git
    ```
 
 2. Move into the project directory:
